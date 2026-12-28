@@ -1,0 +1,5 @@
+<Bindings>
+	<Binding name="TATIEFOREVER_SPEAK" header="TATIEFOREVER" category="ADDONS">
+		TatieForever_Speak()
+	</Binding>
+</Bindings>

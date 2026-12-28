@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: Tatie Forever
+## Notes: Un bouton pour lancer des réflexions de tatie aux joueurs que vous croisez.
+## Version: @project-version@
+## Category: Roleplay
+## IconTexture: Interface\Icons\INV_ValentinesCandy
+## SavedVariablesPerCharacter: TatieForeverDB
+
+Core\Init.lua
+
+Phrases\Generales.lua
+Phrases\Classes.lua
+Phrases\Taties.lua
+
+Core\Tatie.lua
+Core\Button.lua
+Core\Commands.lua
